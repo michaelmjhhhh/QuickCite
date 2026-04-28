@@ -1,0 +1,9 @@
+{
+  "id": "quickcite",
+  "name": "QuickCite",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Convert pasted URLs into MLA webpage citations from inside Obsidian.",
+  "author": "Michael",
+  "isDesktopOnly": false
+}
